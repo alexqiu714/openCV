@@ -1,22 +1,12 @@
 import cv2
-img=cv2.imread("Lesson 1 - Introduction/mario.jpeg", 1)
-cv2.imshow("mario", img)
+import numpy as np
 
-cv2.waitKey(0)
+img=cv2.imread("tree.jpg",1)
 
-cv2.imwrite("mario.jpeg", img)
+rb=cv2.copyMakeBorder(img,400,400,400,400,cv2.BORDER_REFLECT)
+cv2.imshow("awd",rb)
 
-img1=cv2.imread("Lesson 1 - Introduction/mario.jpeg", 1)
-B, G, R=cv2.split(img1)
-
-cv2.imshow("gsplit", G)
-
-cv2.waitKey(0)
-
-cv2.imshow("bsplit", B)
-
-cv2.waitKey(0)
-
-cv2.imshow("rsplit", R)
+sb=cv2.copyMakeBorder(img,5,5,5,5,cv2.BORDER_CONSTANT,value=1)
+cv2.imshow("qfw",sb)
 
 cv2.waitKey(0)
